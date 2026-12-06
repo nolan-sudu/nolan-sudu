@@ -5,7 +5,6 @@
 I build secure, reliable, and user-focused software across full-stack web development, internal tooling, and interactive applications.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nolansudu/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nolan-sudu)
 [![Western University](https://img.shields.io/badge/Western_University-4F2683?style=for-the-badge&logo=google-scholar&logoColor=white)](https://www.uwo.ca/)
 
 ## 👨‍💻 About Me
@@ -106,10 +105,3 @@ I build secure, reliable, and user-focused software across full-stack web develo
 Expected graduation: **April 2028**
 
 **Relevant coursework:** Operating Systems, Computer Networks, Software Project Management & Requirements, Database Management Systems, Web Technologies, Human–Computer Interaction, Microprocessors
-
-## 📫 Connect
-
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nolansudu/)
-[![GitHub](https://img.shields.io/badge/Explore_my_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nolan-sudu)
-
-<p align="center"><em>Building thoughtful software, one project at a time.</em></p>
