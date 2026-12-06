@@ -26,7 +26,7 @@ I build secure, reliable, and user-focused software across full-stack web develo
       <p><strong>Python · Flask · React · PostgreSQL · AWS</strong></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/nolan-sudu/">Protos</a></h3>
+      <h3>Protox</h3>
       <p>A campus safety application designed to improve emergency visibility through a real-time alert system and responsive mobile interface.</p>
       <p><strong>HTML · CSS · JavaScript · Node.js · SQL</strong></p>
     </td>
@@ -99,7 +99,7 @@ I build secure, reliable, and user-focused software across full-stack web develo
 
 **Bachelor of Engineering in Software Engineering (Co-op)** — Western University
 
-Expected graduation: **April 2027**
+Expected graduation: **April 2028**
 
 **Relevant coursework:** Operating Systems, Computer Networks, Software Project Management & Requirements, Database Management Systems, Web Technologies, Human–Computer Interaction, Microprocessors
 
