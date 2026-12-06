@@ -106,8 +106,7 @@ Expected graduation: **April 2028**
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nolan-sudu&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="Nolan's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nolan-sudu&layout=compact&hide_border=true&theme=tokyonight" alt="Nolan's top languages" />
+  <img height="165" src="https://github-stats-alpha.vercel.app/api?username=nolan-sudu" alt="Nolan's GitHub statistics" />
 </p>
 
 ## 📫 Connect
