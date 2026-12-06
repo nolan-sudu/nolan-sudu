@@ -4,7 +4,7 @@
 
 I build secure, reliable, and user-focused software across full-stack web development, internal tooling, and interactive applications.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nolansudu/) [![Western University](https://img.shields.io/badge/Western_University-4F2683?style=for-the-badge&logo=google-scholar&logoColor=white)](https://www.uwo.ca/) [![AutoVerify](https://img.shields.io/badge/AutoVerify-1D4ED8?style=for-the-badge)](https://www.autoverify.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nolansudu/) [![Western University](https://img.shields.io/badge/Western_University-4F2683?style=for-the-badge&logo=google-scholar&logoColor=white)](https://www.uwo.ca/) [![AutoVerify](https://img.shields.io/badge/AutoVerify-1D4ED8?style=for-the-badge&logo=building&logoColor=white)](https://www.autoverify.com)
 
 ## 👨‍💻 About Me
 
