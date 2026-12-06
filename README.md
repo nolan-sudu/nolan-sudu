@@ -4,13 +4,12 @@
 
 I build secure, reliable, and user-focused software across full-stack web development, internal tooling, and interactive applications.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nolansudu/)
-[![Western University](https://img.shields.io/badge/Western_University-4F2683?style=for-the-badge&logo=google-scholar&logoColor=white)](https://www.uwo.ca/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nolansudu/) [![Western University](https://img.shields.io/badge/Western_University-4F2683?style=for-the-badge&logo=google-scholar&logoColor=white)](https://www.uwo.ca/) [![AutoVerify](https://img.shields.io/badge/AutoVerify-1D4ED8?style=for-the-badge)](https://www.autoverify.com)
 
 ## 👨‍💻 About Me
 
 - 🎓 Software Engineering student at **Western University**, graduating **April 2028**
-- 💼 Software Development Intern at [**AutoVerify**](https://www.autoverify.com), building internal tools and user-facing features
+- 💼 Software Development Intern at **AutoVerify**, building internal tools and user-facing features
 - 🌐 Focused on **full-stack development**, **secure applications**, **test automation**, and **quality software engineering**
 - 🤝 Experience collaborating through code reviews, Agile ceremonies, Git workflows, and cross-functional teams
 - 🚀 Interested in internships and opportunities to contribute to meaningful, production-ready software
