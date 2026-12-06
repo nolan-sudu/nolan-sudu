@@ -1,20 +1,13 @@
-# Nolan Sudu
+# Nolan Suduwelikanda
 
-**Computer Science Student & Software Developer**
-
-I build practical software that combines thoughtful design, reliable code, and a great user experience. I enjoy solving real problems across web development, software engineering, and game development.
+**Software Engineering Student & Software Developer**
 
 ## 👋 About Me
 
-<!-- Personalize this section with the details that best represent you. -->
-
-- 🎓 Computer Science student at [Western University](https://www.uwo.ca/) 
+- 🎓 Software Engineering student at [Western University](https://www.uwo.ca/) 
 - 💻 Interested in **full-stack development, secure applications, and software engineering**
-- 🌱 Currently improving my skills in TypeScript, JavaScript, and modern web technologies
-- 🤝 Open to internships, co-op opportunities, and collaborative software projects
-- 📫 Connect with me on [GitHub](https://github.com/nolan-sudu)
-
-> Add a short professional summary here: your degree, current focus, and the kind of work or opportunities you are seeking.
+- 🤝 Currently working at [AutoVerify](https://www.autoverify.com) as a Software Development Intern
+- 📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/nolansudu/)!
 
 ## 🚀 Featured Projects
 
