@@ -16,6 +16,10 @@ I build secure, reliable, and user-focused software across full-stack web develo
 - 🤝 Experience collaborating through code reviews, Agile ceremonies, Git workflows, and cross-functional teams
 - 🚀 Interested in internships and opportunities to contribute to meaningful, production-ready software
 
+<p align="center">
+  <img width="100%" src="https://github-stats-alpha.vercel.app/api?username=nolan-sudu" alt="Nolan's GitHub statistics" />
+</p>
+
 ## 🚀 Featured Projects
 
 <table>
@@ -102,12 +106,6 @@ I build secure, reliable, and user-focused software across full-stack web develo
 Expected graduation: **April 2028**
 
 **Relevant coursework:** Operating Systems, Computer Networks, Software Project Management & Requirements, Database Management Systems, Web Technologies, Human–Computer Interaction, Microprocessors
-
-## 📊 GitHub Activity
-
-<p align="center">
-  <img height="165" src="https://github-stats-alpha.vercel.app/api?username=nolan-sudu" alt="Nolan's GitHub statistics" />
-</p>
 
 ## 📫 Connect
 
