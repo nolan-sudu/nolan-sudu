@@ -14,7 +14,7 @@ I build secure, reliable, and user-focused software across full-stack web develo
 - 🤝 Experience collaborating through code reviews, Agile ceremonies, Git workflows, and cross-functional teams
 - 🚀 Interested in internships and opportunities to contribute to meaningful, production-ready software
 
-<a href="https://github.com/nolan-sudu"><img width="75%" align="left" src="https://github-stats-alpha.vercel.app/api?username=nolan-sudu&include_all_commits=true" alt="Nolan's GitHub statistics — view the nolan-sudu profile" /></a>
+<a href="https://github.com/nolan-sudu"><img width="75%" align="left" src="https://awesome-github-stats.azurewebsites.net/user-stats/nolan-sudu?theme=github-dark" alt="Nolan's all-time GitHub contribution statistics" /></a>
 
 <br clear="left" />
 
