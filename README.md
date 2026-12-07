@@ -14,7 +14,7 @@ I build secure, reliable, and user-focused software across full-stack web develo
 - 🤝 Experience collaborating through code reviews, Agile ceremonies, Git workflows, and cross-functional teams
 - 🚀 Interested in internships and opportunities to contribute to meaningful, production-ready software
 
-<a href="https://github.com/nolan-sudu"><img width="75%" align="left" src="https://awesome-github-stats.azurewebsites.net/user-stats/nolan-sudu?theme=github-dark" alt="Nolan's all-time GitHub contribution statistics" /></a>
+<a href="https://github.com/nolan-sudu"><img width="75%" align="left" src="https://github-readme-streak-stats.herokuapp.com?user=nolan-sudu&theme=dark&hide_border=true" alt="Nolan's GitHub contribution streak and all-time contributions" /></a>
 
 <br clear="left" />
 
@@ -28,7 +28,7 @@ I build secure, reliable, and user-focused software across full-stack web develo
       <p><strong>Python · Flask · React · PostgreSQL · AWS</strong></p>
     </td>
     <td width="50%" valign="top">
-      <h3>Protox</h3>
+      <h3 id="protox">Protox</h3>
       <p>A campus safety application designed to improve emergency visibility through a real-time alert system and responsive mobile interface.</p>
       <p><strong>HTML · CSS · JavaScript · Node.js · SQL</strong></p>
     </td>
